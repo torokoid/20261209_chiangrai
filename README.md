@@ -258,7 +258,7 @@ p.note { display: none; }
 
 
 <h2><span class="yellow">1日の終わりはメタバース内のイベントを楽しませていただきました</span></h2>
-<a href="20261209_00001.png" target="_blank"><img src="20261209_00001.png" alt="サンプル画像" class="responsive-media"></a>
+<a href="20261208_00001.png" target="_blank"><img src="20261208_00001.png" alt="サンプル画像" class="responsive-media"></a>
 
 
 
